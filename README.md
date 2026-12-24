@@ -59,3 +59,7 @@ Cancellation restores physical stock once and leaves reservations unchanged.
 | Initial three-branch merge | gpt-6.2-sol | medium |
 | Completed code review | gpt-6.3-astra | low |
 | Review fixes and merge | gpt-6.3-astra | low |
+
+## Codex evidence
+
+[Latest evidence pack](docs/codex-evidence-pack.md)
